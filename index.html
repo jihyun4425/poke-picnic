@@ -1,0 +1,12 @@
+﻿<!doctype html>
+<html lang="ko"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>포켓피크닉 | 포켓몬 굿즈샵</title>
+<link rel="stylesheet" href="style.css">
+<header><a href="./"><i></i>포켓피크닉</a><button onclick="filterBy('찜')">♡ 찜</button><button onclick="$('basket').showModal()">장바구니 <b id="count"></b></button></header>
+<main>
+<section><div><small>POKÉMON PICNIC CLUB</small><h1>오늘은 포켓몬과<br>피크닉 가는 날!</h1><a href="#shop">굿즈 보러 가기　↘</a></div><img src="picnic.png" alt="소풍을 나온 피카츄와 이브이"></section>
+<div id="shop"><h2>굿즈 둘러보기</h2><input type="search" id="query" placeholder="포켓몬이나 상품 검색" aria-label="상품 검색" oninput="render()"></div>
+<nav id="filters"></nav><div id="grid"></div>
+</main><footer>포켓피크닉 · 비공식 팬 제작 데모입니다. 상품과 가격은 예시이며 결제와 배송은 진행되지 않습니다.</footer>
+<dialog id="basket"><button class="close" onclick="this.parentNode.close()" aria-label="닫기">×</button><h2>장바구니</h2><div id="lines"></div><h3>합계　<span id="total"></span></h3><button class="cta" id="order" onclick="finish()">모의 주문하기</button></dialog>
+<dialog id="detail"></dialog>
+<script src="shop.js"></script></html>
